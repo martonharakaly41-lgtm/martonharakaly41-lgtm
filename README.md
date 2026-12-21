@@ -2,13 +2,13 @@
 
 Mérnökinformatikus BSc hallgató a Debreceni Egyetemen.
 
-**Amivel foglalkozom:** C, C++, C#, Java, Python, Bash, Verilog  
+**Amivel foglalkozom:** C, C++, C#, Java, Python, Bash  
 **Eszközök:** Linux Mint, Git, VS Code, IntelliJ, PyCharm, Rider  
 **Nyelvek:** magyar, román, angol (B2 nyelvvizsga)
 
 ## Kiemelt projekt
 
-**[HTML képgaléria-generátor](https://github.com/martonharakaly41-lgtm/html-galeria-generator)** (Java): egy képmappából és az almappáiból böngészhető, statikus HTML-galériát készít.
+**[HTML képgaléria-generátor](https://github.com/martonharakaly41-lgtm/html-galeria-generator)** (Java): egy képmappából és az almappáiból böngészhető, statikus HTML-galériát készít. **[Élő demó](https://martonharakaly41-lgtm.github.io/html-galeria-generator/)**
 
 ## További projektek
 
