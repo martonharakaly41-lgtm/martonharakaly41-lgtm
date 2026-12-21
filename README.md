@@ -13,7 +13,7 @@ Mérnökinformatikus BSc hallgató a Debreceni Egyetemen.
 ## További projektek
 
 - **[C](https://github.com/martonharakaly41-lgtm/Projects_in_C):** parancssori sablonkészítő, mappakezelő segédprogram
-- **[Java](https://github.com/martonharakaly41-lgtm/Projects_in_java):** adatszerkezetek tesztekkel, törtek, fájlfeldolgozás
+- **[Java](https://github.com/martonharakaly41-lgtm/Projects_in_java):** filmkereső, diákrangsor, szógyakoriság tesztekkel, adatszerkezetek
 - **[C#](https://github.com/martonharakaly41-lgtm/Projects_in_CSharp):** szállodai foglalás, könyvtári adatmodell
 - **[Python](https://github.com/martonharakaly41-lgtm/Projects_in_Python):** Münchausen-számok, bankszámla, anagrammák
 
