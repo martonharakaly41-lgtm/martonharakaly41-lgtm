@@ -4,7 +4,7 @@ Mérnökinformatikus BSc hallgató a Debreceni Egyetemen.
 
 **Amivel foglalkozom:** C, C++, C#, Java, Python, Bash, Verilog  
 **Eszközök:** Linux Mint, Git, VS Code, IntelliJ, PyCharm, Rider  
-**Nyelvek:** magyar, román (folyékony), angol (B2 nyelvvizsga)
+**Nyelvek:** magyar, román, angol (B2 nyelvvizsga)
 
 ## Kiemelt projekt
 
