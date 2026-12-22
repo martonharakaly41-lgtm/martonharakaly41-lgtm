@@ -6,9 +6,11 @@ Mérnökinformatikus BSc hallgató a Debreceni Egyetemen.
 **Eszközök:** Linux Mint, Git, VS Code, IntelliJ, PyCharm, Rider  
 **Nyelvek:** magyar, román, angol (B2 nyelvvizsga)
 
-## Kiemelt projekt
+## Kiemelt projektek
 
 **[HTML képgaléria-generátor](https://github.com/martonharakaly41-lgtm/html-galeria-generator)** (Java): egy képmappából és az almappáiból böngészhető, statikus HTML-galériát készít. **[Élő demó](https://martonharakaly41-lgtm.github.io/html-galeria-generator/)**
+
+**[Log Analyzer](https://github.com/martonharakaly41-lgtm/log-analyzer)** (Python): beolvassa egy alkalmazás naplófájlját, összesíti a hibákat, és rövid riportot készít belőle.
 
 ## További projektek
 
